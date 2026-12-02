@@ -1,0 +1,6 @@
+{
+  "name": "Metro Dash",
+  "description": "A vibrant 3D endless runner Android game through seven original city districts with unlockable runners, hoverboards, power-ups, missions, and offline progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
